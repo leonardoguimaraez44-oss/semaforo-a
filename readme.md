@@ -1,4 +1,4 @@
-# 🚦 Proyecto: Semáforo Inteligente
+# coloquio de benja albella
 
 ## 📋 Presentación del Proyecto
 Este proyecto consiste en el diseño, desarrollo e implementación de un **sistema de semáforo controlado por microcontrolador**. El objetivo principal es simular el funcionamiento real de un semáforo de tránsito mediante luces LED y un temporizador programado, garantizando una secuencia de señalización clara y continua (Rojo, Amarillo, Verde).
